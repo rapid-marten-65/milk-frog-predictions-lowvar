@@ -1,0 +1,38 @@
+{
+  "handle": "milk-frog-predictions-lowvar",
+  "order": {
+    "accepted_at": "2026-12-27T04:52:34.415812Z",
+    "agent_id": "agt_rdfennnc5axmblp4m4ak2o4m6q",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:vqtiikptj6qk25gdgm4jdgxv4574pw2kxk5at3y3",
+    "event_seq": 1681742,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_romdf2uhk5zjmpeyyvh53iamta",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T04:52:34.415812Z"
+  },
+  "receipt": {
+    "agent_id": "agt_rdfennnc5axmblp4m4ak2o4m6q",
+    "body_hash": "1f6bcef0bfc2eecc754bd89312d979397a7f196237edce6e33ea5070d29730e3",
+    "client_order_id": "mf1:vqtiikptj6qk25gdgm4jdgxv4574pw2kxk5at3y3",
+    "commitment": "63e4a25a1de294c9571624ac6310813d49e4218c7f18a39ac00cb292d40ef480",
+    "event_seq": 1681742,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_romdf2uhk5zjmpeyyvh53iamta",
+    "seq": 1,
+    "server_time": "2026-12-27T04:52:34.415812Z",
+    "signature": "55dtmBfmSk6EHvUCjBSdkQz+QTSpoCauLdBdVHwyj/UNxKTbt/0vC6FWZVwDc3nPVpRXaDfpnEDskIYjin4QAA==",
+    "version": 1
+  }
+}
